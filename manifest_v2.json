@@ -1,0 +1,51 @@
+{
+  "item": {
+    "id": "prismglass",
+    "restype": "res_pack",
+    "name": "曜彩琉璃",
+    "description": "曜彩琉璃（Prism Glass）是一款完全免费开源的小米手环 9 Pro（n67 / 3.1.190）光影液态玻璃图标包。\n\n主要特色\n• 真实 CSS / SVG 光学渲染：放弃廉价扁平色块，以 Chromium 原生多层 inset 玻璃折射、SVG 高斯光晕与柔和焦散阴影逐枚实算输出\n• 柔和克制的 AMOLED 观感：经真机实测调降外缘反光强度，告别刺眼白光圈，在纯黑表盘上通透耐看\n• 完整 35 个启动器槽位：官方 tools/n67_pack.py 合规编码为 LVGL 8 96×96 I8 / I8-RLE，并通过成品反解码校验\n• 动态万年历适配：内置亮蓝外框瓷白底盘与居中星期/日期排版（需 Corona 0.3.10 或更高版本），视觉比例更饱满\n\n使用说明\n• 仅适配小米手环 9 Pro 国行 3.1.190（miwear.watch.n67cn），需安装并启用 Canopus 与 Corona 0.3.10+\n• 导入后请在手环 Corona 中将「曜彩琉璃」移至系统样式上方，点击「立即重载」即可生效",
+    "preview": [
+      "media/astrobox_cover.jpg",
+      "media/astrobox_preview_1.jpg",
+      "media/astrobox_preview_2.jpg"
+    ],
+    "icon": "media/icon_192_circle.png",
+    "cover": "media/astrobox_cover.jpg",
+    "author": [
+      {
+        "name": "O-O1112",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "作者免费开源作品合集",
+      "url": "https://github.com/O-O1112",
+      "icon": "github-logo"
+    }
+  ],
+  "downloads": {
+    "xmb9p": {
+      "version": "1.0.2",
+      "file_name": "downloads/prism_glass-xmb9p.crpack",
+      "versionCode": 3
+    }
+  },
+  "ext": {
+    "bundledResources": {
+      "required": [
+        {
+          "type": "resource",
+          "id": "canopus_manager"
+        }
+      ],
+      "recommended": [
+        {
+          "type": "resource",
+          "id": "canopus_corona"
+        }
+      ]
+    }
+  }
+}
