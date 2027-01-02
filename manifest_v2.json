@@ -38,12 +38,10 @@
         {
           "type": "resource",
           "id": "canopus_manager"
-        }
-      ],
-      "recommended": [
+        },
         {
           "type": "resource",
-          "id": "canopus_corona"
+          "id": "corona"
         }
       ]
     }
