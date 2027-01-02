@@ -7,7 +7,8 @@
     "preview": [
       "media/astrobox_cover.jpg",
       "media/astrobox_preview_1.jpg",
-      "media/astrobox_preview_2.jpg"
+      "media/astrobox_preview_2.jpg",
+      "media/disclaimer.jpg"
     ],
     "icon": "media/icon_192_circle.png",
     "cover": "media/astrobox_cover.jpg",
